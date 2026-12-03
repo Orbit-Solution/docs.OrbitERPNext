@@ -50,7 +50,7 @@ function Index() {
           <p className="mx-auto mt-6 max-w-xl text-lg text-muted-foreground">Learn how to use OrbitERPNext and the Orbit Framework.</p>
           <div className="mt-10 flex flex-wrap justify-center gap-4">
             <Link to="/docs/$slug" params={{ slug: "accounting" }} className="inline-flex items-center gap-2 rounded-lg bg-primary px-6 py-3 font-semibold text-primary-foreground hover:opacity-90">View Docs <ArrowRight className="size-4" /></Link>
-            <a href={DESK_URL} className="rounded-lg border border-border px-6 py-3 font-semibold hover:bg-secondary">Open Stock Desk</a>
+        
           </div>
         </section>
 
